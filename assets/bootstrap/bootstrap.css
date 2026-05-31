@@ -743,7 +743,7 @@ progress {
   justify-content: center;
   width: 15%;
   padding: 0;
-  color: #fff;
+  color: #555;
   text-align: center;
   background: none;
   border: 0;
@@ -759,7 +759,7 @@ progress {
 .carousel-control-prev:hover, .carousel-control-prev:focus,
 .carousel-control-next:hover,
 .carousel-control-next:focus {
-  color: #fff;
+  color: #555;
   text-decoration: none;
   outline: 0;
   opacity: 0.9;
